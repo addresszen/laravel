@@ -2,7 +2,7 @@
 
 # AddressZen Laravel Package
 
-Set your AddressZen API key in `.env`, then inject the [PHP SDK](https://packagist.org/packages/addresszen/sdk) client into a controller, or call the facade. Laravel 12 or 13, PHP 8.2 or later.
+Set your AddressZen API key in `.env`, then inject the [PHP SDK](https://packagist.org/packages/addresszen/sdk) client into a controller, or call the facade. Laravel 12 or 13, PHP 8.3 or later.
 
 ```bash
 composer require addresszen/laravel

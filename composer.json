@@ -24,8 +24,8 @@
         "issues": "https://github.com/addresszen/feedback/issues"
     },
     "require": {
-        "php": "^8.2",
-        "addresszen/sdk": "^0.1",
+        "php": "^8.3",
+        "addresszen/sdk": "^0.2",
         "illuminate/contracts": "^12.0 || ^13.0",
         "illuminate/support": "^12.0 || ^13.0"
     },
@@ -43,7 +43,7 @@
             "url": "../php",
             "options": {
                 "versions": {
-                    "addresszen/sdk": "0.1.0"
+                    "addresszen/sdk": "0.2.0"
                 }
             }
         }
